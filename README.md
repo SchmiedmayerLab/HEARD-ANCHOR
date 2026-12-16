@@ -145,7 +145,7 @@ This project is licensed under the MIT License. See [LICENSE.md](LICENSE.md) for
 Matthias C. Lutz and Paul Schmiedmayer. *HEARD-ANCHOR*. Zenodo. [10.5281/zenodo.25262005](https://doi.org/10.5281/zenodo.25262005).
 
 This DOI covers all releases. To cite a specific release, use the DOI on its Zenodo record.
-GitHub’s *Cite this repository* button uses the metadata in [CITATION.cff](CITATION.cff).
+GitHub’s [*Cite this repository*](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files) button uses the metadata in [CITATION.cff](CITATION.cff).
 
 ## Our Research
 
