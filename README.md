@@ -12,6 +12,7 @@ SPDX-License-Identifier: MIT
 
 [![Build and Test](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/actions/workflows/checks.yml/badge.svg)](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/actions/workflows/checks.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/blob/main/LICENSE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262005.svg)](https://doi.org/10.5281/zenodo.25262005)
 
 Patients use portal messages to ask their care teams for help between visits. To study how
 those needs vary by disease stage, we link two sources of information. HEARD extracts individual
@@ -141,7 +142,10 @@ This project is licensed under the MIT License. See [LICENSE.md](LICENSE.md) for
 
 ## Citation
 
-If you use this software, please cite it using the metadata in [CITATION.cff](CITATION.cff), which GitHub surfaces through the [*Cite this repository*](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files) button.
+Matthias C. Lutz and Paul Schmiedmayer. *HEARD-ANCHOR*. Zenodo. [10.5281/zenodo.25262005](https://doi.org/10.5281/zenodo.25262005).
+
+This DOI covers all releases. To cite a specific release, use the DOI on its Zenodo record.
+GitHub’s *Cite this repository* button uses the metadata in [CITATION.cff](CITATION.cff).
 
 ## Our Research
 
