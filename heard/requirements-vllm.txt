@@ -1,0 +1,33 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Environment with vLLM, for 11_run_extraction.py, 19_knn_graph.py, 20_umap_layout.py,
+# 21_cluster_sweep.py, 24_final_clustering.py, 25_seed_stability.py and 27_cluster_evidence.py.
+# Python 3.11. It is kept apart from requirements.txt because vLLM brings its own torch (2.11.0).
+# The pinned versions are the ones these steps were run with. torch comes with vLLM, and
+# pynndescent is pinned although no step imports it: umap-learn uses it for the neighbour
+# search, and its version decides the graph.
+#
+# Model: RedHatAI/Llama-3.3-70B-Instruct-quantized.w4a16 at revision
+# c862528b57a16c7bf5bfa2c3b04a6134bb901bb5: Llama-3.3-70B-Instruct quantized with GPTQ
+# (llm-compressor) to 4-bit symmetric integer weights in groups of 128, with 16-bit activations
+# and lm_head left unquantized. It is loaded from a local copy whose directory is given in
+# MODEL_PATH. One NVIDIA L40S with 46 GB per worker.
+#
+# Settings, as set in 11_run_extraction.py: quantization compressed-tensors, KV cache fp8,
+# max_model_len 6144, gpu_memory_utilization 0.92, enforce_eager, temperature 0, max_tokens 2500
+# (--max-tokens).
+
+vllm==0.21.0
+numpy==2.3.5
+pandas==3.0.3
+pyarrow==24.0.0
+scikit-learn==1.9.0
+umap-learn==0.5.12
+pynndescent==0.6.0
+hdbscan==0.8.44

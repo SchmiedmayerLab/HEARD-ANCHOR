@@ -1,0 +1,16 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Packages for the two Python steps of ANCHOR, 12_prevent_compute.py and 22_prevent_by_year.py.
+# The SQL steps run in BigQuery and need no Python packages. Python 3.11. The pinned versions are
+# the ones these steps were run with.
+
+pandas==2.2.2
+google-cloud-bigquery==3.41.0
+db-dtypes==1.6.0
+pyarrow==17.0.0

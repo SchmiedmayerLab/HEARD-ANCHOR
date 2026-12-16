@@ -1,0 +1,23 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Environment for every script in analysis/. Python 3.11. The pinned versions are the ones the
+# analyses were run with. pynndescent is pinned although no script imports it: umap-learn uses
+# it for the neighbour search, and its version decides the graph.
+
+numpy==2.4.5
+pandas==2.2.2
+pyarrow==17.0.0
+scipy==1.17.1
+duckdb==1.5.5
+google-cloud-bigquery==3.41.0
+google-cloud-bigquery-storage==2.39.0
+db-dtypes==1.6.0
+umap-learn==0.5.12
+pynndescent==0.6.0
+hdbscan==0.8.43

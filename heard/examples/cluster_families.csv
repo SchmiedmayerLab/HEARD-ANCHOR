@@ -1,0 +1,2 @@
+cluster,name,family,family_alt,n_questions,decision_basis
+0,Example cluster name,EXAMPLE family,EXAMPLE alternative,1234,top category 72.0; signals agree

@@ -1,0 +1,25 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Environment for the HEARD steps 10b, 12 to 18, 23 and 26. The steps named in
+# requirements-vllm.txt use that environment instead. Python 3.11.
+#
+# The pinned versions are the ones these steps were run with. torch was the CUDA 12.4 build
+# (2.6.0+cu124).
+#
+# Embeddings, 18_embed_questions.py: sentence-transformers/all-MiniLM-L6-v2, 384 dimensions,
+# L2-normalized, float32, encoder batch size 1024. The model runs on a GPU when one is available.
+
+numpy==2.4.5
+google-cloud-bigquery==3.41.0
+pandas==2.2.2
+pyarrow==17.0.0
+sentence-transformers==5.5.0
+torch==2.6.0
+scikit-learn==1.8.0
+scipy==1.17.1

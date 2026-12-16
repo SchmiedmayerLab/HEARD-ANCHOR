@@ -1,0 +1,17 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Packages for the figure scripts 02 to 08. Python 3.11. The pinned versions are the ones the
+# figures were rendered with. 01_umap_2d.py runs in the environment of heard/requirements-vllm.txt,
+# like heard/20_umap_layout.py, whose layout it repeats in two dimensions.
+
+matplotlib==3.10.9
+numpy==2.4.5
+pandas==2.2.2
+pillow==12.2.0
+pyarrow==17.0.0

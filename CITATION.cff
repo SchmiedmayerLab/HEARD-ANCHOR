@@ -1,0 +1,22 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+- family-names: "Lutz"
+  given-names: "Matthias C."
+  orcid: "https://orcid.org/0009-0003-6104-260X"
+- family-names: "Schmiedmayer"
+  given-names: "Paul"
+  orcid: "https://orcid.org/0000-0002-8607-9148"
+title: "HEARD-ANCHOR"
+license: MIT
+url: "https://github.com/SchmiedmayerLab/HEARD-ANCHOR"
+repository-code: "https://github.com/SchmiedmayerLab/HEARD-ANCHOR"

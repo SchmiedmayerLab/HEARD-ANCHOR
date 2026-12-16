@@ -1,0 +1,12 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+sqlglot==30.40.0
+coverage==7.18.0
+duckdb==2.0.1
+pyarrow==26.0.1

@@ -1,0 +1,32 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+version: 2
+multi-ecosystem-groups:
+  weekly-dependencies:
+    schedule:
+      interval: "weekly"
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: "weekly-dependencies"
+    cooldown:
+      default-days: 7
+  # Only validation tooling follows routine upgrades. Study environments are frozen.
+  - package-ecosystem: "pip"
+    directory: "/tests"
+    allow:
+      - dependency-name: "coverage"
+      - dependency-name: "duckdb"
+      - dependency-name: "pyarrow"
+      - dependency-name: "sqlglot"
+    patterns: ["*"]
+    multi-ecosystem-group: "weekly-dependencies"
+    cooldown:
+      default-days: 7

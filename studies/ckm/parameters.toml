@@ -1,0 +1,61 @@
+#
+# This source file is part of the HEARD-ANCHOR open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# Descriptive record only. No pipeline step loads these values as defaults.
+
+[cohort]
+# Observation period of the messages, from two exports of the same record system. Adults are
+# patients aged 18 or older on the day the cohort table is built (anchor/01_cohort_base.sql).
+first_observed_year = 2009
+last_observed_year = 2026
+first_message = "2009-05-19"
+last_message = "2026-06-30"
+export_tables_created = ["2026-01-12", "2026-07-06"]
+cohort_tables_built = ["2026-05-27", "2026-07-06"]
+stage_year = "episode start"  # heard/06_episodes_staged.sql
+
+[extraction]
+# heard/requirements-vllm.txt and heard/11_run_extraction.py
+model = "RedHatAI/Llama-3.3-70B-Instruct-quantized.w4a16"
+revision = "c862528b57a16c7bf5bfa2c3b04a6134bb901bb5"
+quantization = "compressed-tensors"
+kv_cache_dtype = "fp8"
+max_model_len = 6144
+default_max_tokens = 2500
+temperature = 0.0
+
+[embedding]
+# heard/18_embed_questions.py loads the model at this revision.
+model = "sentence-transformers/all-MiniLM-L6-v2"
+revision = "c9745ed1d9f207416be6d2e6f8de32d1f16199bf"
+dimensions = 384
+normalize_embeddings = true
+
+[layout]
+# heard/19_knn_graph.py and heard/20_umap_layout.py
+n_neighbors = 30
+n_components = 10
+min_dist = 0.0
+metric = "cosine"
+seed = 20260527
+
+[clustering]
+# analysis/09_per_stage_clustering.py records the joint threshold.
+# heard/24_final_clustering.py takes it as an argument.
+min_cluster_size = 34000
+min_samples = 10
+metric = "euclidean"
+sweep_min_cluster_size = [11000, 22000, 34000, 45000, 60000, 90000]
+stability_seeds = [20260528, 20260529, 20260530, 20260531, 20260532]
+
+[versions]
+# The lock files of each folder hold the complete environments.
+hdbscan_joint_clustering = "0.8.44"      # heard/requirements-vllm-lock.txt
+hdbscan_per_stage_clustering = "0.8.43"  # analysis/requirements-lock.txt
+torch_embedding = "2.6.0"                # heard/requirements-lock.txt
+torch_extraction = "2.11.0"              # heard/requirements-vllm-lock.txt
