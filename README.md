@@ -11,7 +11,9 @@ SPDX-License-Identifier: MIT
 # HEARD-ANCHOR
 
 [![Build and Test](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/actions/workflows/checks.yml/badge.svg)](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/actions/workflows/checks.yml)
+[![REUSE status](https://api.reuse.software/badge/github.com/SchmiedmayerLab/HEARD-ANCHOR)](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/actions/workflows/repository-standards.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SchmiedmayerLab/HEARD-ANCHOR/blob/main/LICENSE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262005.svg)](https://doi.org/10.5281/zenodo.25262005)
 
 Patients use portal messages to ask their care teams for help between visits. To study how
 those needs vary by disease stage, we link two sources of information. HEARD extracts individual

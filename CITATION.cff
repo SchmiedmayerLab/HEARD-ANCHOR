@@ -9,6 +9,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: "10.5281/zenodo.25262005"
 authors:
 - family-names: "Lutz"
   given-names: "Matthias C."
