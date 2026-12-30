@@ -6,7 +6,7 @@
 # SPDX-License-Identifier: MIT
 #
 
-sqlglot==30.40.0
+sqlglot==30.41.0
 coverage==7.18.0
 duckdb==2.0.1
-pyarrow==26.0.1
+pyarrow==27.0.0
